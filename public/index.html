@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>SmartGov Assist</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>SmartGov Assist</header>
+
+<div class="container">
+
+<h2>Check Your Scheme Eligibility</h2>
+
+<form action="results.html" method="GET">
+
+<label>Name</label>
+<input type="text" name="name" required>
+
+<label>Category</label>
+<select name="category">
+
+<option value="student">Student</option>
+<option value="farmer">Farmer</option>
+<option value="women">Women</option>
+<option value="senior">Senior Citizen</option>
+<option value="general">General Citizen</option>
+
+</select>
+
+<label>Annual Income (₹)</label>
+<input type="number" name="income" required>
+
+<label>Area</label>
+<select name="area">
+
+<option value="Urban">Urban</option>
+<option value="Rural">Rural</option>
+
+</select>
+
+<label>Documents Available</label>
+<input type="text" name="docs" placeholder="Aadhar, Ration Card">
+
+<button type="submit">Find Schemes</button>
+
+</form>
+
+</div>
+
+</body>
+
+</html>

@@ -1,0 +1,29 @@
+[
+  {
+    "name": "PM-KISAN",
+    "category": "Farmer",
+    "maxIncome": 300000,
+    "states": ["All"],
+    "gender": "Any",
+    "benefit": "₹6000 per year",
+    "documents": ["Aadhaar", "Land records", "Bank account details"]
+  },
+  {
+    "name": "Kalyana Lakshmi",
+    "category": "Women",
+    "maxIncome": 200000,
+    "states": ["Telangana"],
+    "gender": "Female",
+    "benefit": "₹1,00,000 marriage assistance",
+    "documents": ["Aadhaar", "Income certificate", "Caste certificate"]
+  },
+  {
+    "name": "National Scholarship Portal",
+    "category": "Student",
+    "maxIncome": 250000,
+    "states": ["All"],
+    "gender": "Any",
+    "benefit": "Scholarship up to ₹50,000",
+    "documents": ["Aadhaar", "Marksheet", "Income certificate"]
+  }
+]  

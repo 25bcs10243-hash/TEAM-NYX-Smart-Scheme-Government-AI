@@ -1,0 +1,16 @@
+[
+  {
+    "name": "sanath kumar",
+    "income": 20000,
+    "age": 50,
+    "category": "Entrepreneur",
+    "location": "Urban"
+  },
+  {
+    "name": "sanath kumar",
+    "income": 1000,
+    "age": 20,
+    "category": "Student",
+    "location": "Urban"
+  }
+]
